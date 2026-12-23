@@ -1,0 +1,131 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    outline: none;
+}
+
+#form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    margin-top: 50px;
+}
+
+#form-edit{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    margin-top: 50px;
+}
+#edit__button{
+    background-color: rgb(99, 245, 126);
+    color: white;
+    font-size: 18px;
+    border: none;
+    cursor: pointer;
+    width: 500px;
+    padding: 10px 16px;
+    border: 1px solid rgb(194, 193, 193);
+    border-radius: 4px;
+}
+
+input,
+#submit__button {
+    width: 500px;
+    padding: 10px 16px;
+    border: 1px solid rgb(194, 193, 193);
+    border-radius: 4px;
+}
+
+#submit__button {
+    background-color: rgb(99, 245, 126);
+    color: white;
+    font-size: 18px;
+    border: none;
+    cursor: pointer;
+}
+
+#main {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    width: 100%;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border: 1px solid rgb(180, 177, 177);
+    padding: 20px;
+    border-radius: 6px;
+    box-shadow: 5px 5px 2px rgb(207, 206, 206);
+}
+
+img {
+    width: 300px;
+    height: 300px;
+    cursor: pointer;
+}
+
+.name {
+    font-size: 25px;
+}
+
+.status {
+    font-size: 18px;
+    color: green;
+}
+
+.speed {
+    font-size: 18px;
+    color: red;
+}
+
+.power {
+    font-size: 18px;
+    color: rgb(202, 96, 40);
+}
+
+.strength {
+    font-size: 18px;
+    color: rgb(163, 17, 225);
+}
+
+.level {
+    font-size: 18px;
+    color: blue;
+}
+#edit-btn{
+    width: 100px;
+    height: 35px;
+    background-color: green;
+    color: white;
+    border-radius: 10px;
+}
+#delete-btn{
+    width: 100px;
+    height: 35px;
+    background-color: red;
+    color: white;
+    border-radius: 10px;
+}
+#modal-edit {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55); 
+    backdrop-filter: blur(4px);
+    display: none; 
+    justify-content: center;
+    align-items: flex-start; 
+    padding: 40px 16px;
+    z-index: 1000;
+    overflow-y: auto;
+}
